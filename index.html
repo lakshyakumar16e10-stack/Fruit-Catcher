@@ -1,0 +1,41 @@
+&lt;!DOCTYPE html&gt;
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Fruit Catcher</title>
+
+    <script src="p5.js"></script>
+    <script src="p5.dom.min.js"></script>
+    <script src="p5.sound.min.js"></script>
+    <script src="matter.js"></script>
+    <script src="p5.play.js"></script>
+
+    <script src="https://www.gstatic.com/firebasejs/7.16.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/7.16.0/firebase-database.js"></script>
+
+    <script>
+        var firebaseConfig = {
+            apiKey: "YOUR_API_KEY",
+            authDomain: "YOUR_AUTH_DOMAIN",
+            databaseURL: "YOUR_DATABASE_URL",
+            projectId: "YOUR_PROJECT_ID",
+            storageBucket: "YOUR_STORAGE_BUCKET",
+            messagingSenderId: "YOUR_SENDER_ID",
+            appId: "YOUR_APP_ID"
+        };
+
+        // Enable after configuring a new Firebase project.
+        // firebase.initializeApp(firebaseConfig);
+    </script>
+
+    <script src="player.js"></script>
+    <script src="form.js"></script>
+    <script src="game.js"></script>
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+    <script src="sketch.js"></script>
+</body>
+</html>
