@@ -26,3 +26,13 @@ Asset origins and redistribution permissions are currently under review.
 ## Development
 
 Originally developed during my early programming years and revisited in December 2026.
+
+## Running the Project
+
+This is a historical source-code archive, not a playable release.
+
+Third-party graphical assets and bundled libraries have been
+excluded because their redistribution permissions are unverified.
+
+A compatible Firebase configuration, graphical assets and
+external libraries are required to run the game.
